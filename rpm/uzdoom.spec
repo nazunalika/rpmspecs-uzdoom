@@ -1,7 +1,7 @@
 # Global settings
 %global major_version 5
 %global minor_version 0
-%global micro_version 3
+%global micro_version 4
 %global arc_name UZDoom
 %define debug_package %{nil}
 
@@ -170,6 +170,9 @@ echo "INFO: %{name}:   https://forum.zdoom.org/viewtopic.php?t=81099"
 #{_libdir}/cmake/*
 
 %changelog
+* Thu Dec 17 2026 Louis Abel <tucklesepk@gmail.com> - 5.0.4-1
+- Update to 5.0.4
+
 * Wed Sep 23 2026 Louis Abel <tucklesepk@gmail.com> - 5.0.3-1
 - Update to 5.0.3
 - Remove devel
